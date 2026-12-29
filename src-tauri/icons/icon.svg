@@ -1,0 +1,70 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1024 1024"
+  fill="#0ea5e9"
+>
+  <defs>
+    <radialGradient id="faceGlow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.2" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background rounded square -->
+  <rect
+    x="64"
+    y="64"
+    width="896"
+    height="896"
+    rx="220"
+    fill="#0f172a"
+  />
+
+  <!-- Face outline -->
+  <path
+    d="M512 220c-145 0-263 117-263 261s118 261 263 261 263-117 263-261-118-261-263-261Z"
+    fill="#1e293b"
+    stroke="#334155"
+    stroke-width="8"
+  />
+
+  <!-- Hair -->
+  <path
+    d="M512 216c-150 0-270 110-270 246h540c0-136-120-246-270-246Z"
+    fill="#0f172a"
+  />
+
+  <!-- Eyes -->
+  <ellipse cx="385" cy="400" rx="26" ry="18" fill="#0ea5e9" />
+  <ellipse cx="639" cy="400" rx="26" ry="18" fill="#0ea5e9" />
+
+  <!-- Nose -->
+  <path d="M500 440q-8 8-8 16q0 8 8 16" fill="#334155" />
+
+  <!-- Mouth -->
+  <path
+    d="M460 520q12 12 52 0"
+    fill="none"
+    stroke="#334155"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+
+  <!-- Biometric scan ring -->
+  <circle cx="512" cy="450" r="140" fill="none" stroke="url(#faceGlow)" stroke-width="4" opacity="0.6" />
+
+  <!-- Scan lines -->
+  <path
+    d="M372 450h300"
+    fill="none"
+    stroke="#fff"
+    stroke-width="2"
+    stroke-linecap="round"
+    opacity="0.5"
+  />
+
+  <!-- Fingerprint dots -->
+  <circle cx="430" cy="380" r="6" fill="#0ea5e9" opacity="0.8" />
+  <circle cx="594" cy="420" r="5" fill="#0ea5e9" opacity="0.7" />
+  <circle cx="480" cy="470" r="4" fill="#0ea5e9" opacity="0.6" />
+</svg>
